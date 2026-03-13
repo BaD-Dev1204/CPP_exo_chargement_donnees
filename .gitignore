@@ -1,0 +1,59 @@
+# Visual Studio / C++ / .NET
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories
+Debug*/
+Release*/
+x64/Debug/
+x64/Release/
+
+# Compiled Object files
+*.obj
+*.o
+*.pdb
+*.idb
+*.ipdb
+*.ipch
+
+# Precompiled headers
+*.pch
+*.gch
+
+# Compiled Dynamic libraries
+*.dll
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.lib
+*.a
+*.lo
+
+# Executables
+*.exe
+*.out
+*.app
+*.metagen
+*.log
+*.recipe
+
+# Build logs and temporary files
+*.tlog
+*.lastbuildstate
+*.cache
+*.FileListAbsolute.txt
+*.AssemblyReference.cache
+*.vcxproj.SuggestedBindingRedirects.cache
+
+# Database / Data files you don't want to track
+*.mdb
+*.txt
+
+# Others
+*.vsidx
+read.lock
